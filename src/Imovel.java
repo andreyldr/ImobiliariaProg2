@@ -14,7 +14,7 @@ public abstract class Imovel {
     protected LocalDate dataConclusao;
     protected ClienteUsuario clienteUsuario;
 
-    public Imovel(LocalDate dataConstrucao, CategoriaImovel categoria, Double valorSugerido, Endereco endereco, LocalDate dataDisponibilizacao) {
+    public Imovel(LocalDate dataConstrucao, CategoriaImovel casa, StatusImovel categoria, Endereco valorSugerido, Double endereco, LocalDate dataDisponibilizacao) {
         this.dataConstrucao = dataConstrucao;
         this.categoria = categoria;
         this.status = status;
