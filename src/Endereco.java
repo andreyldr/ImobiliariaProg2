@@ -6,4 +6,8 @@ public class Endereco {
     private String cidade;
     private String estado;
     private String cep;
+
+    public String getBairro() {
+    return bairro;
+    }
 }
