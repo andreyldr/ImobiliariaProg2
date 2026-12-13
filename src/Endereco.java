@@ -7,7 +7,21 @@ public class Endereco {
     private String estado;
     private String cep;
 
+    public Endereco(String logradouro, String numero, String complemento, String bairro, String cidade, String estado, String cep) {
+        this.logradouro = logradouro;
+        this.numero = numero;
+        this.complemento = complemento;
+        this.bairro = bairro;
+        this.cidade = cidade;
+        this.estado = estado;
+        this.cep = cep;
+    }
+
     public String getBairro() {
-    return bairro;
+        return bairro;
+    }
+
+    public String getEnderecoCompleto() {
+        return logradouro + ", " + numero + (complemento != null && !complemento.isEmpty() ? " - " + complemento : "") + " - " + bairro + ", " + cidade + "/" + estado + " (" + cep + ")";
     }
 }
