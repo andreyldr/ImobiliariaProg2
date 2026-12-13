@@ -8,3 +8,13 @@ public class ImovelDAO{
   public ImovelDAO(){
     this.imoveis = new ArrayList<>();
   }
+
+  //Cadastrar Imóvel 
+  public void cadastrar(Imovel imovel){
+    imoveis.add(imovel);
+  }
+
+  //Listar todos os imóveis
+  public List<Imovel>listarTodos(){
+    return new ArrayList<>(imoveis);
+  }
