@@ -1,4 +1,5 @@
 import java.time.LocalDate;
+import out.Autenticavel;
 
 public class Funcionario extends Pessoa implements Autenticavel {
     private String telefone;

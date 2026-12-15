@@ -9,17 +9,14 @@ public class ImovelDAO {
         this.imoveis = new ArrayList<>();
     }
 
-    // Cadastrar imóvel
     public void cadastrar(Imovel imovel) {
         imoveis.add(imovel);
     }
 
-    // Listar todos os imóveis
     public List<Imovel> listarTodos() {
         return new ArrayList<>(imoveis);
     }
 
-    // Buscar imóveis pelo status
     public List<Imovel> buscarPorStatus(StatusImovel status) {
         List<Imovel> resultado = new ArrayList<>();
 
@@ -32,7 +29,6 @@ public class ImovelDAO {
         return resultado;
     }
 
-    // Buscar imóveis pelo bairro
     public List<Imovel> buscarPorBairro(String bairro) {
         List<Imovel> resultado = new ArrayList<>();
 
@@ -48,7 +44,6 @@ public class ImovelDAO {
         return resultado;
     }
 
-    // Atualizar imóvel
     public void atualizar(Imovel antigo, Imovel novo) {
         int indice = imoveis.indexOf(antigo);
 
@@ -57,7 +52,6 @@ public class ImovelDAO {
         }
     }
 
-    // Excluir imóvel
     public void excluir(Imovel imovel) {
         imoveis.remove(imovel);
     }
